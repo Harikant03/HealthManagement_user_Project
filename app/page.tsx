@@ -1,9 +1,5 @@
-import Image from "next/image";
+import { redirect } from "next/navigation"; 
 
 export default function Home() {
-  return (
-    <>
-    hi this is my home page
-    </>
-  );
+  redirect("/auth/login");
 }
